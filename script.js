@@ -35,7 +35,7 @@ document.addEventListener("DOMContentLoaded", () => {
         grid.innerHTML = "";
         data.forEach((fileObj, fileIndex) => {
             const card = document.createElement("div");
-            card.className = "card";
+            card.className = "card k-box sm";
             card.dataset.filename = fileObj.filename;
             card.dataset.fileindex = fileIndex;
             
@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         <div class="macro-item-header">
                             <span class="macro-name">${macro.name}</span>
                             <div class="macro-item-controls">
-                                <button type="button" class="preview-btn" title="Toggle G-code Preview">Show Macro</button>
+                                <button type="button" class="k-btn preview-btn" title="Toggle G-code Preview">Show Macro</button>
                                 <span class="checkbox"></span>
                             </div>
                         </div>
